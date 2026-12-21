@@ -1,0 +1,13 @@
+{
+  "description": "Reference vector for the canonical serializer. Any implementation must produce these exact bytes and hash.",
+  "input": {
+    "class": "formal",
+    "statement": "example atomic claim",
+    "scope": {
+      "units": "none"
+    },
+    "evidence_as_of": "2026-01-01"
+  },
+  "canonical_bytes": "{\"class\":\"formal\",\"evidence_as_of\":\"2026-01-01\",\"scope\":{\"units\":\"none\"},\"statement\":\"example atomic claim\"}",
+  "expected_hash": "83eaca0f626ae716a453f2c511c46ee4c411b038901f8c1fcc26131555a19292"
+}
